@@ -1,0 +1,4 @@
+# Purpose
+The annotation workflow allows Perseids users to identify passages of texts and then perform any number of annotations on those passages. In particular we are interested in providing the ability to make commentaries on passages, attach a bibliography to the commentary, and associate translations with the original Greek or Latin passage, be those translations pre-existing or entered by the user at the time of annotation. The annotation graphical user interface (GUI), generates from the various annotations a JSON data structure that follows the [Open Annotation](https://www.w3.org/community/openannotation/) standard.
+
+# Background
